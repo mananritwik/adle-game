@@ -2649,5 +2649,169 @@
   "director": null,
   "creditNote": null,
   "creditSource": "https://indrabasak.github.io/rays-world-of-advertising"
+ },
+ {
+  "id": "cadbury-celebrations-srk-my-ad",
+  "brand": "Cadbury Celebrations",
+  "aliases": [
+   "Celebrations",
+   "Cadburys Celebrations"
+  ],
+  "accept": [
+   "Cadbury Dairy Milk"
+  ],
+  "category": "Chocolate and sweets",
+  "year": 2021,
+  "yearApprox": false,
+  "clues": [
+   "Diwali 2021, with small shops still hurting from the pandemic.",
+   "A film star tells you to buy from your local shops, and he seems to know them by name.",
+   "Shah Rukh Khan stars. Ogilvy used machine learning to recreate his face and voice.",
+   "The advertiser sells gift boxes of chocolate but lets small shops borrow its ad.",
+   "Its hashtag said it was not just an ad for this famous chocolate name."
+  ],
+  "tagline": "Not just a Cadbury ad",
+  "taglineEnglish": null,
+  "story": "Shopkeepers could make their own version by filling in a few details. It won a Titanium Lion at Cannes in 2022.",
+  "sources": [
+   "https://www.afaqs.com/news/advertising/cadbury-appoints-shah-rukh-khan-as-the-brand-ambassador-of-countless-small-stores",
+   "https://archive.adgully.com/cadbury-s-shah-rukh-khan-my-ad-is-1st-titanium-lion-winner-for-india-119609.html",
+   "https://www.wpp.com/en/case-studies/ogilvy-and-wavemaker-notjustacadburyad"
+  ],
+  "medium": "tv",
+  "youtube": "5WECsbqAQSk",
+  "agency": "Ogilvy India",
+  "director": null,
+  "creditNote": null,
+  "creditSource": "https://www.afaqs.com/news/advertising/cadbury-appoints-shah-rukh-khan-as-the-brand-ambassador-of-countless-small-stores"
+ },
+ {
+  "id": "nike-cricket-traffic-jam",
+  "brand": "Nike",
+  "aliases": [
+   "nike india"
+  ],
+  "accept": [],
+  "category": "Clothes, shoes and luggage",
+  "year": 2007,
+  "yearApprox": false,
+  "clues": [
+   "Early 2007, a World Cup is coming, and nothing on this city street is moving.",
+   "Boys climb onto a bus roof and start a match. An elephant fields the ball.",
+   "JWT's Agnello Dias led it. Zaheer Khan and Sreesanth watch from the jam, and the song is in Konkani.",
+   "It sells sports gear, from the company that made the Indian team's jerseys.",
+   "It ends in a frozen leap and three words: 'Just Do It'."
+  ],
+  "tagline": "Just Do It",
+  "taglineEnglish": null,
+  "story": "A statue of an old Parsi man with a raised finger plays the umpire. The film won a Wood Pencil at D&AD in 2008.",
+  "sources": [
+   "https://www.afaqs.com/news/advertising/17210_nike-just-play-it-anywhere-anytime",
+   "https://www.dandad.org/work/d-ad-awards-archive/traffic"
+  ],
+  "medium": "tv",
+  "youtube": "Mpvuz8gg79Q",
+  "agency": "JWT India",
+  "director": "Abhinay Deo",
+  "creditNote": null,
+  "creditSource": "https://www.afaqs.com/news/advertising/17210_nike-just-play-it-anywhere-anytime"
+ },
+ {
+  "id": "vicks-touch-of-care",
+  "brand": "Vicks",
+  "aliases": [
+   "vicks vaporub",
+   "vix"
+  ],
+  "accept": [],
+  "category": "Health and home",
+  "year": 2017,
+  "yearApprox": false,
+  "clues": [
+   "2017. A girl is on a journey, the day she joins a boarding school.",
+   "An orphan describes the mother who took her in, and asks why that mother is denied basic rights.",
+   "Neeraj Ghaywan directed it. Gauri Sawant, a transgender activist, plays herself as the mother.",
+   "Its maker sells relief for coughs and colds, but no product drives the plot.",
+   "Its hashtag promises a touch of care, from the maker of VapoRub."
+  ],
+  "tagline": "Generations of Care",
+  "taglineEnglish": null,
+  "story": "The daughter says she wants to become a lawyer, to fight for her mother's rights. The film won a Gold Spike at Spikes Asia in 2017.",
+  "sources": [
+   "https://www.campaignindia.in/video/weekend-watch-vicks-touchofcare/435195",
+   "https://www.npr.org/sections/goatsandsoda/2017/04/15/523974501/mummy-is-transgender-a-new-commercial-is-the-talk-of-india",
+   "https://www2.spikes.asia/winners/2017/film/entry.cfm?entryid=2419&award=2"
+  ],
+  "medium": "tv",
+  "youtube": "GiRryilIOLE",
+  "agency": "Publicis Singapore",
+  "director": "Neeraj Ghaywan",
+  "creditNote": null,
+  "creditSource": "https://www.campaignindia.in/video/weekend-watch-vicks-touchofcare/435195"
+ },
+ {
+  "id": "mumbai-police-punishing-signal",
+  "brand": "Mumbai Police",
+  "aliases": [
+   "mumbai traffic police",
+   "bombay police"
+  ],
+  "accept": [],
+  "category": "Travel and public service",
+  "year": 2020,
+  "yearApprox": false,
+  "clues": [
+   "January 2020, at jammed crossings in a city that cannot stop making noise.",
+   "Drivers lean on their horns, and the red light starts its countdown all over again.",
+   "FCB Interface made it. Noise meters at the signals reset the timer above 85 decibels.",
+   "Not a product at all: a public force trying to teach motorists some patience.",
+   "The city force that said: honk more, wait more."
+  ],
+  "tagline": "Honk more, wait more",
+  "taglineEnglish": null,
+  "story": "The force called the signal a small experiment. It was talked about around the world, and won a Gold, two Silver and two Bronze Lions at Cannes in 2021.",
+  "sources": [
+   "https://www.afaqs.com/news/advertising/mumbai-traffic-police-incentivises-honkers-with-wait-time",
+   "https://www.arabnews.com/world/mumbai-tests-noisy-drivers-with-punishing-signal-1636321",
+   "https://www.brandinginasia.com/fcb-wins-big-for-the-punishing-signal-at-cannes/"
+  ],
+  "medium": "tv",
+  "youtube": "C_yMdEFNmEw",
+  "agency": "FCB Interface",
+  "director": "Akshay Nair",
+  "creditNote": null,
+  "creditSource": "https://www.afaqs.com/news/advertising/mumbai-traffic-police-incentivises-honkers-with-wait-time"
+ },
+ {
+  "id": "mp-tourism-toys",
+  "brand": "MP Tourism",
+  "aliases": [
+   "Madhya Pradesh Tourism",
+   "Madhya Pradesh"
+  ],
+  "accept": [],
+  "category": "Travel and public service",
+  "year": 2016,
+  "yearApprox": false,
+  "clues": [
+   "Mid-2010s. A cheerful tune sung by a child, over a white floor covered with little figures.",
+   "Bobble-headed holidaymakers meet wildlife, a sweet seller and a row of monks, and everything is a plaything.",
+   "Vijay Sawant directed it for Ogilvy. The figures were 3D printed, then painted.",
+   "It wants you to spend your holiday in one particular state.",
+   "The state that calls itself the heart of Incredible India."
+  ],
+  "tagline": "MP mein dil hua bachche sa",
+  "taglineEnglish": "In MP the heart becomes like a child's",
+  "story": "The toys were designed, 3D printed, painted and assembled for the shoot. The film won a Graphite Pencil at D&AD in 2018.",
+  "sources": [
+   "https://www.campaignindia.in/video/mp-promises-to-bring-out-the-child-within-with-charming-toy-story/427675",
+   "https://www.dandad.org/work/d-ad-awards-archive/m-p-tourism-toys"
+  ],
+  "medium": "tv",
+  "youtube": "XyVkut_Vyo0",
+  "agency": "Ogilvy & Mather",
+  "director": "Vijay Sawant",
+  "creditNote": null,
+  "creditSource": "https://www.campaignindia.in/video/mp-promises-to-bring-out-the-child-within-with-charming-toy-story/427675"
  }
 ]

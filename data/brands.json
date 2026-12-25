@@ -396,6 +396,14 @@
   "aliases": []
  },
  {
+  "name": "Cadbury Celebrations",
+  "category": "Chocolate and sweets",
+  "aliases": [
+   "celebrations",
+   "cadburys celebrations"
+  ]
+ },
+ {
   "name": "Alpenliebe",
   "category": "Chocolate and sweets",
   "aliases": []
@@ -1433,7 +1441,18 @@
  {
   "name": "MP Tourism",
   "category": "Travel and public service",
-  "aliases": []
+  "aliases": [
+   "madhya pradesh tourism",
+   "madhya pradesh"
+  ]
+ },
+ {
+  "name": "Mumbai Police",
+  "category": "Travel and public service",
+  "aliases": [
+   "mumbai traffic police",
+   "bombay police"
+  ]
  },
  {
   "name": "The Times of India",
@@ -1478,7 +1497,10 @@
  {
   "name": "Vicks",
   "category": "Health and home",
-  "aliases": []
+  "aliases": [
+   "vicks vaporub",
+   "vix"
+  ]
  },
  {
   "name": "Hexit",

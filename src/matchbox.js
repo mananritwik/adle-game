@@ -9,6 +9,11 @@ const steam = l('M38 26q-6-8 0-15M50 24q-6-8 0-15M62 26q-6-8 0-15', 'K', 3);
 
 // id: [name on the box, drawing in a 100 x 100 square]
 const DRAW = {
+  'mp-tourism-toys': ['Khilone', c(50, 34, 20, 'O') + f('M30 30q2-20 20-20t20 20z', 'R') + f('M32 56h36l6 30H26z', 'Y') + e(50, 90, 28, 7, 'G') + c(43, 36, 3, 'K') + c(57, 36, 3, 'K') + l('M42 44q8 7 16 0M32 56h36l6 30H26z')],
+  'cadbury-celebrations-srk-my-ad': ['Apni Dukaan', f('M14 44h72v46H14z', 'W') + f('M10 24h80l6 20H4z', 'R') + f('M22 54h26v36H22z', 'B') + f('M54 54h26v20H54z', 'Y') + l('M14 44h72v46H14zM10 24h80l6 20H4zM22 54h26v36H22zM54 54h26v20H54z')],
+  'nike-cricket-traffic-jam': ['Gully Cricket', f('M8 52h84v32H8z', 'R') + f('M16 58h16v12H16zM40 58h16v12H40zM64 58h16v12H64z', 'Y') + l('M8 52h84v32H8z') + c(26, 86, 8, 'K') + c(74, 86, 8, 'K') + c(46, 18, 8, 'O') + l('M46 26v16l-6 10M46 42l8 10M46 32l16-6') + c(82, 20, 5, 'R')],
+  'mumbai-police-punishing-signal': ['Horn Mat Do', f('M32 6h36v72H32z', 'K') + c(50, 20, 9, 'R') + c(50, 42, 9, 'Y') + c(50, 64, 9, 'G') + l('M50 78v20M20 14l-8-6M20 26H8M80 14l8-6M80 26h12')],
+  'vicks-touch-of-care': ['Maa', c(38, 26, 13, 'O') + c(62, 40, 10, 'O') + f('M14 94q0-48 26-50 22 4 24 50z', 'P') + f('M48 94q0-38 16-40 18 4 20 40z', 'Y') + l('M14 94q0-48 26-50 22 4 24 50zM48 94q0-38 16-40 18 4 20 40z')],
   'nirma-washing-powder': ['Twirl', c(50, 20, 10, 'O') + f('M39 20q0-14 11-14t11 14q-11-8-22 0z', 'K') + f('M42 31h16l5 17h-26z', 'W') + f('M37 46h26q8 20 27 30-40 18-80 0 19-10 27-30z', 'W') + l('M42 34L20 22M58 34l22-12M43 86v10M57 86v10M36 58q-4 12-14 20M50 56v26M64 58q4 12 14 20') + l('M37 46h26q8 20 27 30-40 18-80 0 19-10 27-30z')],
   'fevicol-bus': ['Full Bus', f('M10 38h80v40H10z', 'R') + f('M16 44h14v14H16zM35 44h14v14H35zM54 44h14v14H54zM73 44h12v14H73z', 'Y') + l('M10 38h80v40H10zM10 66h80') + [18, 30, 42, 54, 66, 78].map((x, i) => c(x, 29 - (i % 2) * 4, 6, i % 2 ? 'B' : 'P') + c(x + 5, 16 - (i % 2) * 3, 5, i % 2 ? 'G' : 'O')).join('') + c(27, 80, 10, 'K') + c(73, 80, 10, 'K') + c(27, 80, 4, 'W') + c(73, 80, 4, 'W')],
   'vodafone-zoozoo-cricket-alert': ['Egg Head', e(50, 34, 25, 28, 'W') + l('M50 6a25 28 0 1 0 .1 0M50 62v20M50 68L28 56M50 68l22-12M50 82l-9 14M50 82l9 14') + c(41, 32, 4, 'K') + c(59, 32, 4, 'K') + l('M40 45q10 9 20 0')],
