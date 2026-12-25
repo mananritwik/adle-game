@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Adle: the Indian ad bioscope</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Remember the ads between the shows? Peep into a painted bioscope, guess classic Indian TV ads from your childhood, and collect their matchboxes.">
+<meta name="description" content="Remember the ads between the shows? Peep into a painted bioscope, guess classic Indian ads from TV and print, and collect their matchboxes.">
 <meta name="theme-color" content="#123a63">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Adle">
@@ -17,13 +17,13 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A painted bioscope with the name Adle, a bioscopewala with a megaphone and five matchboxes">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="release" content="r-88e1758b">
+<meta name="release" content="r-48b1da4b">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23d2301c'/><circle cx='50' cy='50' r='33' fill='%23ffc61a'/><circle cx='50' cy='50' r='21' fill='%2322100c'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bakbak+One&family=Mukta:wght@400;600&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&text=%E0%A5%A7%E0%A5%A8%E0%A5%A9%E0%A5%AA%E0%A5%AB&display=swap">
-<link rel="stylesheet" href="r-88e1758b/style.css">
+<link rel="stylesheet" href="r-48b1da4b/style.css">
 </head>
 <body data-mode="arrival">
 <div class="scene" id="scene" aria-hidden="true"><img src="assets/lane.jpg" alt="" width="2000" height="1125"></div>
@@ -67,11 +67,7 @@
       <p>Peep into a painted bioscope full of old Indian ads. Name the brand, win its matchbox.</p>
       <p class="learn"><button type="button" id="how">How to play</button><button type="button" id="story">The story behind it</button></p>
       <button class="skip" id="resume" hidden></button>
-      <form id="birth" class="birth" novalidate>
-        <label for="born">What year were you born?</label>
-        <div class="field"><input id="born" inputmode="numeric" maxlength="4" placeholder="1988" autocomplete="bday-year"><button class="go" type="submit">Play my childhood</button></div>
-        <p class="note" id="born-note" role="status"></p>
-      </form>
+      <button type="button" class="skip" id="start"><b lang="hi-Latn">Chalo, dekho!</b><span>Start with five mixed ads</span></button>
       <p class="or">Or pick a show</p>
       <div class="shows" id="shows"></div>
     </article>
@@ -80,7 +76,7 @@
       <p class="progress" data-progress></p>
       <label for="brand">Which brand is it?</label>
       <div class="field">
-        <input id="brand" type="text" placeholder="Which brand?" role="combobox" aria-expanded="false" aria-controls="options" aria-autocomplete="list" enterkeyhint="go" autocapitalize="words" spellcheck="false">
+        <input id="brand" type="text" placeholder="Which brand?" role="combobox" aria-expanded="false" aria-controls="options" aria-autocomplete="list" enterkeyhint="go" autocapitalize="words" autocorrect="off" spellcheck="false">
         <ul id="options" role="listbox" aria-label="Brands" hidden></ul>
         <button class="go" type="submit">Guess</button>
       </div>
@@ -93,7 +89,7 @@
 
     <article class="panel answer" id="answer" hidden></article>
     <article class="panel finale" id="finale" hidden></article>
-    <footer>Ads belong to their owners and play from YouTube. Clues, stories, drawings and sounds are our own, with sources on every answer.</footer>
+    <footer>Ads belong to their owners and play from YouTube. Clues, stories, drawings and sounds are our own, with sources on every answer.<span id="voice-credit" hidden> Voice made with <a href="https://elevenlabs.io" target="_blank" rel="noopener">elevenlabs.io</a>.</span></footer>
   </section>
 </main>
 <button class="cow" id="cow" hidden aria-label="A cow is blocking the box. Ask her to move"><img src="assets/cow.svg" alt=""></button>
@@ -101,6 +97,6 @@
 <p class="toast" id="toast" role="status" hidden></p>
 <dialog id="welcome" aria-labelledby="welcome-title"></dialog>
 <dialog id="dialog"><div id="dialog-body"></div><form method="dialog"><button class="go">Close</button></form></dialog>
-<script type="module" src="r-88e1758b/app.js"></script>
+<script type="module" src="r-48b1da4b/app.js"></script>
 </body>
 </html>
