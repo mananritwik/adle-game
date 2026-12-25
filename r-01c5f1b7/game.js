@@ -26,11 +26,27 @@ export function editDistance(a, b) {
 
 const names = (brand) => [brand.name, ...(brand.aliases ?? [])].map(normalize);
 
-export function findBrand(text, brands) {
-  const wanted = normalize(text);
-  if (!wanted) return null;
-  const exact = brands.find((b) => names(b).includes(wanted));
-  if (exact) return exact;
+// People often add what the thing is: "parle g biscuit", "nirma powder". Those words are dropped only if the full text finds nothing.
+const PRODUCT = new Set(('ad ads advert advertisement brand company india indian the original classic premium old new wala wali biscuit biscuits cookie cookies cracker crackers noodle noodles snack snacks chips namkeen papad '
+  + 'chocolate chocolates toffee toffees candy candies sweet sweets gum chewing bubblegum mint mints soap soaps shampoo detergent washing powder liquid bar cream lotion talc deo deodorant perfume toothpaste paste tooth '
+  + 'tea chai coffee drink drinks cold cool soft softdrink soda cola juice squash sharbat milk butter ghee cheese oil cooking refined masala masale spice spices salt namak ketchup sauce '
+  + 'scooter scooters scooty bike bikes motorcycle motorcycles motorbike moped car cars tyre tyres tire tires petrol engine glue gum adhesive paint paints cement plywood ply wire wires cable cables switch switches bulb bulbs fan fans '
+  + 'laundry electricals electronics tv television telly radio phone phones mobile mobiles network sim telecom internet app website service services pen pens watch watches shoe shoes chappal chappals sandals suit suits suiting suitings fabric fabrics saree sarees sari saris cloth clothes shirt shirts jeans underwear vest vests banian luggage bag bags suitcase suitcases '
+  + 'bank insurance newspaper paper magazine airline airlines airways flight flights railway railways train trains tourism balm syrup tablet tablets medicine tonic pain mosquito repellent coil churan digestive').split(' '));
+const isProduct = (w) => PRODUCT.has(w) || (w.length >= 5 && [...PRODUCT].some((p) => p.length >= 5 && editDistance(w, p) === 1));
+const wordsOf = (text) => String(text).split(/[^\p{L}\p{N}\p{M}&'’]+/u).filter(Boolean);
+export function withoutProduct(text) { // shorter and shorter versions, last word first
+  let words = wordsOf(text); const out = [];
+  for (let i = words.length - 1; i >= 0 && words.length > 1; i--) if (isProduct(normalize(words[i]))) { words = words.filter((_, k) => k !== i); out.push(words.join(' ')); }
+  return out;
+}
+export function findBrand(text, brands) { // exact names first, with or without the product word, and only then likely typos
+  const tries = [text, ...withoutProduct(text)].map(normalize).filter(Boolean);
+  for (const t of tries) { const exact = brands.find((b) => names(b).includes(t)); if (exact) return exact; }
+  for (const t of tries) { const near = nearest(t, brands); if (near) return near; }
+  return null;
+}
+function nearest(wanted, brands) {
   const allowed = wanted.length >= 8 ? 2 : wanted.length >= 5 ? 1 : 0;
   let best = null, bestDistance = allowed + 1, tie = false;
   for (const brand of brands) {
@@ -42,6 +58,13 @@ export function findBrand(text, brands) {
 }
 
 export function suggest(text, brands, limit = 6) {
+  const whole = suggestFor(text, brands, limit); if (whole.length) return whole;
+  const words = wordsOf(text), last = normalize(words.at(-1) ?? ''); // the last word may still be half typed: "parle g bis"
+  const cut = words.length > 1 && last.length > 1 && [...PRODUCT].some((p) => p.startsWith(last)) ? [words.slice(0, -1).join(' ')] : [];
+  for (const t of [...cut, ...withoutProduct(text)]) { const found = suggestFor(t, brands, limit); if (found.length) return found; }
+  return [];
+}
+function suggestFor(text, brands, limit) {
   const q = normalize(text);
   if (!q) return [];
   const scored = [];

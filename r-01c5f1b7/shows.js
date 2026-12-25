@@ -1,6 +1,6 @@
 // Pure rules for a show: five ads in a row.
 export const SHOW = 5;
-// Eras cover TV ads; print ads of any year have their own show. Birth-year and daily shows mix both.
+// Eras cover TV ads; print ads of any year have their own show. Mixed and daily shows use both.
 export const ERAS = {
   print: { name: 'Newspaper days', years: 'Print ads and hoardings', from: 0, to: 9999, medium: 'print' },
   dd: { name: 'Doordarshan days', years: 'up to 1991', from: 0, to: 1991 },
@@ -22,7 +22,6 @@ export function pickByYears(ads, from, to, played = [], rng = Math.random) {
 }
 export const inEra = (ad, era) => (era.medium ?? 'tv') === (ad.medium ?? 'tv') && ad.year >= era.from && ad.year <= era.to;
 export const pickEra = (ads, key, played, rng) => pickByYears(ads.filter((a) => (ERAS[key].medium ?? 'tv') === (a.medium ?? 'tv')), ERAS[key].from, ERAS[key].to, played, rng);
-export const pickByBirth = (ads, born, played, rng) => pickByYears(ads, born + 5, born + 17, played, rng);
 
 export function dailyShow(ads, day) {
   const start = (day - 1) * SHOW;
