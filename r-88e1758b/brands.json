@@ -1,0 +1,1600 @@
+[
+ {
+  "name": "Nirma",
+  "category": "Laundry",
+  "aliases": [
+   "nirma washing powder",
+   "washing powder nirma"
+  ]
+ },
+ {
+  "name": "Surf",
+  "category": "Laundry",
+  "aliases": [
+   "surf detergent"
+  ]
+ },
+ {
+  "name": "Surf Excel",
+  "category": "Laundry",
+  "aliases": [
+   "surfexcel"
+  ]
+ },
+ {
+  "name": "Ghadi",
+  "category": "Laundry",
+  "aliases": []
+ },
+ {
+  "name": "Rin",
+  "category": "Laundry",
+  "aliases": []
+ },
+ {
+  "name": "Wheel",
+  "category": "Laundry",
+  "aliases": []
+ },
+ {
+  "name": "Ariel",
+  "category": "Laundry",
+  "aliases": [
+   "ariel matic",
+   "arial"
+  ]
+ },
+ {
+  "name": "Tide",
+  "category": "Laundry",
+  "aliases": []
+ },
+ {
+  "name": "Ujala",
+  "category": "Laundry",
+  "aliases": []
+ },
+ {
+  "name": "Henko",
+  "category": "Laundry",
+  "aliases": []
+ },
+ {
+  "name": "Liril",
+  "category": "Soap and body care",
+  "aliases": [
+   "liril soap"
+  ]
+ },
+ {
+  "name": "Lifebuoy",
+  "category": "Soap and body care",
+  "aliases": [
+   "life buoy",
+   "lifeboy"
+  ]
+ },
+ {
+  "name": "Lux",
+  "category": "Soap and body care",
+  "aliases": [
+   "lux soap"
+  ]
+ },
+ {
+  "name": "Cinthol",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Hamam",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Dettol",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Mysore Sandal",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Margo",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Vicco Turmeric",
+  "category": "Soap and body care",
+  "aliases": [
+   "vicco",
+   "vico turmeric",
+   "vicco turmeric cream"
+  ]
+ },
+ {
+  "name": "Fogg",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Axe",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Medimix",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Rexona",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Santoor",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Boroline",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Godrej",
+  "category": "Soap and body care",
+  "aliases": [
+   "godrej soap",
+   "godrej no 1",
+   "godrej no. 1"
+  ]
+ },
+ {
+  "name": "Dove",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Nivea",
+  "category": "Soap and body care",
+  "aliases": []
+ },
+ {
+  "name": "Colgate",
+  "category": "Teeth",
+  "aliases": []
+ },
+ {
+  "name": "Close-Up",
+  "category": "Teeth",
+  "aliases": []
+ },
+ {
+  "name": "Pepsodent",
+  "category": "Teeth",
+  "aliases": []
+ },
+ {
+  "name": "Dabur Red",
+  "category": "Teeth",
+  "aliases": []
+ },
+ {
+  "name": "Dabur Lal Dant Manjan",
+  "category": "Teeth",
+  "aliases": [
+   "lal dant manjan",
+   "dabur red tooth powder",
+   "dabur",
+   "dabur manjan"
+  ]
+ },
+ {
+  "name": "Babool",
+  "category": "Teeth",
+  "aliases": []
+ },
+ {
+  "name": "Promise",
+  "category": "Teeth",
+  "aliases": []
+ },
+ {
+  "name": "Sensodyne",
+  "category": "Teeth",
+  "aliases": []
+ },
+ {
+  "name": "Bajaj",
+  "category": "Two-wheelers",
+  "aliases": [
+   "bajaj auto",
+   "hamara bajaj",
+   "bajaj scooter",
+   "bajaj chetak",
+   "chetak"
+  ]
+ },
+ {
+  "name": "Hero Honda",
+  "category": "Two-wheelers",
+  "aliases": [
+   "herohonda",
+   "hero moto corp"
+  ]
+ },
+ {
+  "name": "Hero",
+  "category": "Two-wheelers",
+  "aliases": []
+ },
+ {
+  "name": "LML Vespa",
+  "category": "Two-wheelers",
+  "aliases": []
+ },
+ {
+  "name": "Kinetic Luna",
+  "category": "Two-wheelers",
+  "aliases": []
+ },
+ {
+  "name": "Bajaj Pulsar",
+  "category": "Two-wheelers",
+  "aliases": [
+   "pulsar"
+  ]
+ },
+ {
+  "name": "TVS Scooty",
+  "category": "Two-wheelers",
+  "aliases": []
+ },
+ {
+  "name": "TVS",
+  "category": "Two-wheelers",
+  "aliases": []
+ },
+ {
+  "name": "Yamaha",
+  "category": "Two-wheelers",
+  "aliases": []
+ },
+ {
+  "name": "Rajdoot",
+  "category": "Two-wheelers",
+  "aliases": []
+ },
+ {
+  "name": "Royal Enfield",
+  "category": "Two-wheelers",
+  "aliases": []
+ },
+ {
+  "name": "Maruti Suzuki",
+  "category": "Cars",
+  "aliases": [
+   "maruti",
+   "maruti udyog"
+  ]
+ },
+ {
+  "name": "Hyundai Santro",
+  "category": "Cars",
+  "aliases": [
+   "santro",
+   "hyundai"
+  ]
+ },
+ {
+  "name": "Tata Indica",
+  "category": "Cars",
+  "aliases": []
+ },
+ {
+  "name": "Tata Motors",
+  "category": "Cars",
+  "aliases": []
+ },
+ {
+  "name": "Mahindra",
+  "category": "Cars",
+  "aliases": []
+ },
+ {
+  "name": "Ambassador",
+  "category": "Cars",
+  "aliases": []
+ },
+ {
+  "name": "Premier Padmini",
+  "category": "Cars",
+  "aliases": []
+ },
+ {
+  "name": "Fiat",
+  "category": "Cars",
+  "aliases": []
+ },
+ {
+  "name": "Tata Nano",
+  "category": "Cars",
+  "aliases": []
+ },
+ {
+  "name": "Volkswagen",
+  "category": "Cars",
+  "aliases": [
+   "vw",
+   "volkswagen vento",
+   "vento"
+  ]
+ },
+ {
+  "name": "Maruti 800",
+  "category": "Cars",
+  "aliases": []
+ },
+ {
+  "name": "MRF",
+  "category": "Tyres and fuel",
+  "aliases": []
+ },
+ {
+  "name": "Ceat",
+  "category": "Tyres and fuel",
+  "aliases": []
+ },
+ {
+  "name": "Apollo Tyres",
+  "category": "Tyres and fuel",
+  "aliases": []
+ },
+ {
+  "name": "JK Tyre",
+  "category": "Tyres and fuel",
+  "aliases": []
+ },
+ {
+  "name": "Castrol",
+  "category": "Tyres and fuel",
+  "aliases": []
+ },
+ {
+  "name": "Indian Oil",
+  "category": "Tyres and fuel",
+  "aliases": []
+ },
+ {
+  "name": "Cadbury Dairy Milk",
+  "category": "Chocolate and sweets",
+  "aliases": [
+   "cadbury",
+   "cadbury's",
+   "dairy milk",
+   "cadburys"
+  ]
+ },
+ {
+  "name": "5 Star",
+  "category": "Chocolate and sweets",
+  "aliases": [
+   "five star",
+   "cadbury 5 star",
+   "cadbury five star",
+   "5star"
+  ]
+ },
+ {
+  "name": "Cadbury Gems",
+  "category": "Chocolate and sweets",
+  "aliases": []
+ },
+ {
+  "name": "Cadbury Celebrations",
+  "category": "Chocolate and sweets",
+  "aliases": [
+   "celebrations",
+   "cadburys celebrations"
+  ]
+ },
+ {
+  "name": "Alpenliebe",
+  "category": "Chocolate and sweets",
+  "aliases": []
+ },
+ {
+  "name": "Kit Kat",
+  "category": "Chocolate and sweets",
+  "aliases": []
+ },
+ {
+  "name": "Amul Chocolate",
+  "category": "Chocolate and sweets",
+  "aliases": []
+ },
+ {
+  "name": "Melody",
+  "category": "Chocolate and sweets",
+  "aliases": []
+ },
+ {
+  "name": "Mango Bite",
+  "category": "Chocolate and sweets",
+  "aliases": []
+ },
+ {
+  "name": "Munch",
+  "category": "Chocolate and sweets",
+  "aliases": []
+ },
+ {
+  "name": "Perk",
+  "category": "Chocolate and sweets",
+  "aliases": []
+ },
+ {
+  "name": "Eclairs",
+  "category": "Chocolate and sweets",
+  "aliases": []
+ },
+ {
+  "name": "Pulse",
+  "category": "Chocolate and sweets",
+  "aliases": []
+ },
+ {
+  "name": "Kismi",
+  "category": "Chocolate and sweets",
+  "aliases": []
+ },
+ {
+  "name": "Pan Pasand",
+  "category": "Chocolate and sweets",
+  "aliases": [
+   "paan pasand",
+   "pan pasand candy",
+   "ravalgaon pan pasand"
+  ]
+ },
+ {
+  "name": "Center Shock",
+  "category": "Gum and mints",
+  "aliases": [
+   "centre shock",
+   "centershock"
+  ]
+ },
+ {
+  "name": "Center Fresh",
+  "category": "Gum and mints",
+  "aliases": []
+ },
+ {
+  "name": "Happydent",
+  "category": "Gum and mints",
+  "aliases": [
+   "happy dent",
+   "happydent white"
+  ]
+ },
+ {
+  "name": "Chlormint",
+  "category": "Gum and mints",
+  "aliases": []
+ },
+ {
+  "name": "Mentos",
+  "category": "Gum and mints",
+  "aliases": [
+   "mentos mint"
+  ]
+ },
+ {
+  "name": "Big Babol",
+  "category": "Gum and mints",
+  "aliases": []
+ },
+ {
+  "name": "Boomer",
+  "category": "Gum and mints",
+  "aliases": []
+ },
+ {
+  "name": "Polo",
+  "category": "Gum and mints",
+  "aliases": []
+ },
+ {
+  "name": "Thums Up",
+  "category": "Soft drinks",
+  "aliases": []
+ },
+ {
+  "name": "Gold Spot",
+  "category": "Soft drinks",
+  "aliases": [
+   "goldspot"
+  ]
+ },
+ {
+  "name": "Limca",
+  "category": "Soft drinks",
+  "aliases": []
+ },
+ {
+  "name": "Pepsi",
+  "category": "Soft drinks",
+  "aliases": [
+   "lehar pepsi",
+   "pepsi cola"
+  ]
+ },
+ {
+  "name": "Coca-Cola",
+  "category": "Soft drinks",
+  "aliases": [
+   "coke",
+   "coca cola",
+   "cocacola"
+  ]
+ },
+ {
+  "name": "Sprite",
+  "category": "Soft drinks",
+  "aliases": [
+   "sprite india"
+  ]
+ },
+ {
+  "name": "Mountain Dew",
+  "category": "Soft drinks",
+  "aliases": []
+ },
+ {
+  "name": "Campa Cola",
+  "category": "Soft drinks",
+  "aliases": [
+   "campa",
+   "campacola"
+  ]
+ },
+ {
+  "name": "Frooti",
+  "category": "Soft drinks",
+  "aliases": [
+   "mango frooti",
+   "fruity",
+   "parle frooti"
+  ]
+ },
+ {
+  "name": "Rasna",
+  "category": "Soft drinks",
+  "aliases": [
+   "rasna soft drink concentrate"
+  ]
+ },
+ {
+  "name": "Paper Boat",
+  "category": "Soft drinks",
+  "aliases": [
+   "paperboat"
+  ]
+ },
+ {
+  "name": "Maaza",
+  "category": "Soft drinks",
+  "aliases": []
+ },
+ {
+  "name": "Slice",
+  "category": "Soft drinks",
+  "aliases": []
+ },
+ {
+  "name": "7Up",
+  "category": "Soft drinks",
+  "aliases": []
+ },
+ {
+  "name": "Mirinda",
+  "category": "Soft drinks",
+  "aliases": []
+ },
+ {
+  "name": "Appy Fizz",
+  "category": "Soft drinks",
+  "aliases": []
+ },
+ {
+  "name": "Real",
+  "category": "Soft drinks",
+  "aliases": []
+ },
+ {
+  "name": "Bournvita",
+  "category": "Milk and health drinks",
+  "aliases": []
+ },
+ {
+  "name": "Complan",
+  "category": "Milk and health drinks",
+  "aliases": []
+ },
+ {
+  "name": "Horlicks",
+  "category": "Milk and health drinks",
+  "aliases": []
+ },
+ {
+  "name": "Boost",
+  "category": "Milk and health drinks",
+  "aliases": []
+ },
+ {
+  "name": "Amul",
+  "category": "Milk and health drinks",
+  "aliases": [
+   "amul milk",
+   "amul butter"
+  ]
+ },
+ {
+  "name": "Mother Dairy",
+  "category": "Milk and health drinks",
+  "aliases": []
+ },
+ {
+  "name": "Maltova",
+  "category": "Milk and health drinks",
+  "aliases": []
+ },
+ {
+  "name": "Tata Tea",
+  "category": "Tea and coffee",
+  "aliases": [
+   "tata chai",
+   "tata tea premium"
+  ]
+ },
+ {
+  "name": "Taj Mahal Tea",
+  "category": "Tea and coffee",
+  "aliases": [
+   "taj mahal",
+   "taj tea",
+   "brooke bond taj mahal",
+   "wah taj"
+  ]
+ },
+ {
+  "name": "Red Label",
+  "category": "Tea and coffee",
+  "aliases": [
+   "brooke bond red label",
+   "brooke bond",
+   "redlabel"
+  ]
+ },
+ {
+  "name": "Nescafe",
+  "category": "Tea and coffee",
+  "aliases": []
+ },
+ {
+  "name": "Bru",
+  "category": "Tea and coffee",
+  "aliases": []
+ },
+ {
+  "name": "Wagh Bakri",
+  "category": "Tea and coffee",
+  "aliases": []
+ },
+ {
+  "name": "Society Tea",
+  "category": "Tea and coffee",
+  "aliases": []
+ },
+ {
+  "name": "Parle-G",
+  "category": "Biscuits and snacks",
+  "aliases": []
+ },
+ {
+  "name": "Britannia",
+  "category": "Biscuits and snacks",
+  "aliases": []
+ },
+ {
+  "name": "Britannia Glucose-D",
+  "category": "Biscuits and snacks",
+  "aliases": [
+   "glucose d",
+   "glucose-d",
+   "britannia glucose d biscuits"
+  ]
+ },
+ {
+  "name": "Bingo",
+  "category": "Biscuits and snacks",
+  "aliases": []
+ },
+ {
+  "name": "Kurkure",
+  "category": "Biscuits and snacks",
+  "aliases": []
+ },
+ {
+  "name": "Lay's",
+  "category": "Biscuits and snacks",
+  "aliases": []
+ },
+ {
+  "name": "Lijjat Papad",
+  "category": "Biscuits and snacks",
+  "aliases": [
+   "lijjat",
+   "lijjat pappad",
+   "lizzat papad"
+  ]
+ },
+ {
+  "name": "Haldiram's",
+  "category": "Biscuits and snacks",
+  "aliases": []
+ },
+ {
+  "name": "Good Day",
+  "category": "Biscuits and snacks",
+  "aliases": []
+ },
+ {
+  "name": "Monaco",
+  "category": "Biscuits and snacks",
+  "aliases": []
+ },
+ {
+  "name": "Uncle Chipps",
+  "category": "Biscuits and snacks",
+  "aliases": []
+ },
+ {
+  "name": "Sunfeast",
+  "category": "Biscuits and snacks",
+  "aliases": []
+ },
+ {
+  "name": "Oreo",
+  "category": "Biscuits and snacks",
+  "aliases": []
+ },
+ {
+  "name": "Maggi",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": [
+   "maggi noodles",
+   "maggie",
+   "magi"
+  ]
+ },
+ {
+  "name": "Kissan",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": []
+ },
+ {
+  "name": "Top Ramen",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": []
+ },
+ {
+  "name": "Yippee",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": []
+ },
+ {
+  "name": "Dhara",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": [
+   "dhara oil",
+   "dhara cooking oil"
+  ]
+ },
+ {
+  "name": "Fortune",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": [
+   "fortune oil",
+   "fortune foods"
+  ]
+ },
+ {
+  "name": "Sundrop",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": []
+ },
+ {
+  "name": "Saffola",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": []
+ },
+ {
+  "name": "Dalda",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": []
+ },
+ {
+  "name": "MDH",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": [
+   "mdh masala",
+   "mdh masale",
+   "mahashian di hatti"
+  ]
+ },
+ {
+  "name": "Everest",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": []
+ },
+ {
+  "name": "Tata Salt",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": []
+ },
+ {
+  "name": "Captain Cook",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": [
+   "captain cook salt",
+   "captain cook namak"
+  ]
+ },
+ {
+  "name": "NECC",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": [
+   "national egg coordination committee",
+   "national egg co-ordination committee",
+   "necc eggs",
+   "eggs"
+  ]
+ },
+ {
+  "name": "Ching's Secret",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": []
+ },
+ {
+  "name": "Prestige",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": []
+ },
+ {
+  "name": "Hawkins",
+  "category": "Noodles, sauces and kitchen",
+  "aliases": []
+ },
+ {
+  "name": "Fevicol",
+  "category": "Glue, paint and building",
+  "aliases": [
+   "fevikol"
+  ]
+ },
+ {
+  "name": "Fevikwik",
+  "category": "Glue, paint and building",
+  "aliases": [
+   "fevi kwik",
+   "feviquick",
+   "fevikwick"
+  ]
+ },
+ {
+  "name": "M-Seal",
+  "category": "Glue, paint and building",
+  "aliases": []
+ },
+ {
+  "name": "Asian Paints",
+  "category": "Glue, paint and building",
+  "aliases": [
+   "asian paint"
+  ]
+ },
+ {
+  "name": "Nerolac",
+  "category": "Glue, paint and building",
+  "aliases": []
+ },
+ {
+  "name": "Berger Paints",
+  "category": "Glue, paint and building",
+  "aliases": []
+ },
+ {
+  "name": "Dulux",
+  "category": "Glue, paint and building",
+  "aliases": []
+ },
+ {
+  "name": "Ambuja Cement",
+  "category": "Glue, paint and building",
+  "aliases": [
+   "ambuja",
+   "ambuja cements"
+  ]
+ },
+ {
+  "name": "Greenply",
+  "category": "Glue, paint and building",
+  "aliases": [
+   "green ply",
+   "greenply plywood"
+  ]
+ },
+ {
+  "name": "CenturyPly",
+  "category": "Glue, paint and building",
+  "aliases": []
+ },
+ {
+  "name": "UltraTech Cement",
+  "category": "Glue, paint and building",
+  "aliases": []
+ },
+ {
+  "name": "Hindware",
+  "category": "Glue, paint and building",
+  "aliases": []
+ },
+ {
+  "name": "Onida",
+  "category": "Electricals and electronics",
+  "aliases": [
+   "onida tv"
+  ]
+ },
+ {
+  "name": "Videocon",
+  "category": "Electricals and electronics",
+  "aliases": []
+ },
+ {
+  "name": "BPL",
+  "category": "Electricals and electronics",
+  "aliases": []
+ },
+ {
+  "name": "Philips",
+  "category": "Electricals and electronics",
+  "aliases": []
+ },
+ {
+  "name": "Havells",
+  "category": "Electricals and electronics",
+  "aliases": [
+   "havels",
+   "havell's"
+  ]
+ },
+ {
+  "name": "Bajaj Bulbs",
+  "category": "Electricals and electronics",
+  "aliases": []
+ },
+ {
+  "name": "Crompton",
+  "category": "Electricals and electronics",
+  "aliases": []
+ },
+ {
+  "name": "Surya",
+  "category": "Electricals and electronics",
+  "aliases": []
+ },
+ {
+  "name": "Usha",
+  "category": "Electricals and electronics",
+  "aliases": []
+ },
+ {
+  "name": "LG",
+  "category": "Electricals and electronics",
+  "aliases": []
+ },
+ {
+  "name": "Samsung",
+  "category": "Electricals and electronics",
+  "aliases": []
+ },
+ {
+  "name": "Weston",
+  "category": "Electricals and electronics",
+  "aliases": []
+ },
+ {
+  "name": "Eveready",
+  "category": "Electricals and electronics",
+  "aliases": []
+ },
+ {
+  "name": "Murphy Radio",
+  "category": "Electricals and electronics",
+  "aliases": [
+   "murphy",
+   "murphy radios"
+  ]
+ },
+ {
+  "name": "Hutch",
+  "category": "Phones and networks",
+  "aliases": [
+   "hutchison",
+   "hutch india"
+  ]
+ },
+ {
+  "name": "Vodafone",
+  "category": "Phones and networks",
+  "aliases": [
+   "vodafone essar",
+   "vodaphone",
+   "vodafone idea"
+  ]
+ },
+ {
+  "name": "Airtel",
+  "category": "Phones and networks",
+  "aliases": [
+   "bharti airtel",
+   "air tel"
+  ]
+ },
+ {
+  "name": "Idea",
+  "category": "Phones and networks",
+  "aliases": [
+   "idea cellular",
+   "!dea"
+  ]
+ },
+ {
+  "name": "Orange",
+  "category": "Phones and networks",
+  "aliases": []
+ },
+ {
+  "name": "Ericsson",
+  "category": "Phones and networks",
+  "aliases": [
+   "ericson",
+   "erickson"
+  ]
+ },
+ {
+  "name": "Nokia",
+  "category": "Phones and networks",
+  "aliases": []
+ },
+ {
+  "name": "Reliance Jio",
+  "category": "Phones and networks",
+  "aliases": []
+ },
+ {
+  "name": "BSNL",
+  "category": "Phones and networks",
+  "aliases": []
+ },
+ {
+  "name": "Tata Docomo",
+  "category": "Phones and networks",
+  "aliases": []
+ },
+ {
+  "name": "Micromax",
+  "category": "Phones and networks",
+  "aliases": []
+ },
+ {
+  "name": "Tata Sky",
+  "category": "TV and entertainment",
+  "aliases": [
+   "tata play",
+   "tatasky"
+  ]
+ },
+ {
+  "name": "Dish TV",
+  "category": "TV and entertainment",
+  "aliases": []
+ },
+ {
+  "name": "Hotstar",
+  "category": "TV and entertainment",
+  "aliases": []
+ },
+ {
+  "name": "Netflix",
+  "category": "TV and entertainment",
+  "aliases": []
+ },
+ {
+  "name": "Star Sports",
+  "category": "TV and entertainment",
+  "aliases": []
+ },
+ {
+  "name": "Radio Mirchi",
+  "category": "TV and entertainment",
+  "aliases": []
+ },
+ {
+  "name": "Raymond",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Garden Vareli",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Vimal",
+  "category": "Clothes, shoes and luggage",
+  "aliases": [
+   "only vimal",
+   "vimal sarees",
+   "vimal saris"
+  ]
+ },
+ {
+  "name": "VIP",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Action Shoes",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Bata",
+  "category": "Clothes, shoes and luggage",
+  "aliases": [
+   "bata shoes",
+   "bata india"
+  ]
+ },
+ {
+  "name": "Lakhani",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Nike",
+  "category": "Clothes, shoes and luggage",
+  "aliases": [
+   "nike india"
+  ]
+ },
+ {
+  "name": "Reebok",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Dollar",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Rupa",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Amul Macho",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Lux Cozi",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Siyaram's",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Peter England",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Zodiac",
+  "category": "Clothes, shoes and luggage",
+  "aliases": [
+   "zodiac ties",
+   "zodiac clothing"
+  ]
+ },
+ {
+  "name": "Titan",
+  "category": "Clothes, shoes and luggage",
+  "aliases": [
+   "titan watches",
+   "titan watch"
+  ]
+ },
+ {
+  "name": "HMT",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Fastrack",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Tanishq",
+  "category": "Clothes, shoes and luggage",
+  "aliases": []
+ },
+ {
+  "name": "Google",
+  "category": "Apps and websites",
+  "aliases": [
+   "google search",
+   "google india"
+  ]
+ },
+ {
+  "name": "Flipkart",
+  "category": "Apps and websites",
+  "aliases": [
+   "flip kart",
+   "flipcart"
+  ]
+ },
+ {
+  "name": "Amazon",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "CRED",
+  "category": "Apps and websites",
+  "aliases": [
+   "cred club",
+   "cred app"
+  ]
+ },
+ {
+  "name": "Swiggy",
+  "category": "Apps and websites",
+  "aliases": [
+   "swiggi",
+   "swigy"
+  ]
+ },
+ {
+  "name": "Swiggy Instamart",
+  "category": "Apps and websites",
+  "aliases": [
+   "instamart"
+  ]
+ },
+ {
+  "name": "Zomato",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "Naukri",
+  "category": "Apps and websites",
+  "aliases": [
+   "naukri.com",
+   "naukri com",
+   "naukari"
+  ]
+ },
+ {
+  "name": "Shaadi.com",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "Bharat Matrimony",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "OLX",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "Ola",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "Dream11",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "PolicyBazaar",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "PhonePe",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "Myntra",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "Urban Company",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "Facebook",
+  "category": "Apps and websites",
+  "aliases": []
+ },
+ {
+  "name": "LIC",
+  "category": "Banks and insurance",
+  "aliases": []
+ },
+ {
+  "name": "HDFC Life",
+  "category": "Banks and insurance",
+  "aliases": []
+ },
+ {
+  "name": "ICICI Prudential",
+  "category": "Banks and insurance",
+  "aliases": []
+ },
+ {
+  "name": "SBI",
+  "category": "Banks and insurance",
+  "aliases": []
+ },
+ {
+  "name": "SBI Life",
+  "category": "Banks and insurance",
+  "aliases": []
+ },
+ {
+  "name": "Max Life",
+  "category": "Banks and insurance",
+  "aliases": []
+ },
+ {
+  "name": "Incredible India",
+  "category": "Travel and public service",
+  "aliases": [
+   "incredible !ndia",
+   "india tourism"
+  ]
+ },
+ {
+  "name": "Indian Railways",
+  "category": "Travel and public service",
+  "aliases": [
+   "railways",
+   "central railway",
+   "mumbai local"
+  ]
+ },
+ {
+  "name": "MakeMyTrip",
+  "category": "Travel and public service",
+  "aliases": []
+ },
+ {
+  "name": "Air India",
+  "category": "Travel and public service",
+  "aliases": [
+   "air-india",
+   "airindia"
+  ]
+ },
+ {
+  "name": "Jet Airways",
+  "category": "Travel and public service",
+  "aliases": [
+   "jet"
+  ]
+ },
+ {
+  "name": "IndiGo",
+  "category": "Travel and public service",
+  "aliases": []
+ },
+ {
+  "name": "Gujarat Tourism",
+  "category": "Travel and public service",
+  "aliases": []
+ },
+ {
+  "name": "MP Tourism",
+  "category": "Travel and public service",
+  "aliases": [
+   "madhya pradesh tourism",
+   "madhya pradesh"
+  ]
+ },
+ {
+  "name": "Mumbai Police",
+  "category": "Travel and public service",
+  "aliases": [
+   "mumbai traffic police",
+   "bombay police"
+  ]
+ },
+ {
+  "name": "The Times of India",
+  "category": "Newspapers and magazines",
+  "aliases": [
+   "times of india",
+   "toi"
+  ]
+ },
+ {
+  "name": "The Hindu",
+  "category": "Newspapers and magazines",
+  "aliases": []
+ },
+ {
+  "name": "The Economist",
+  "category": "Newspapers and magazines",
+  "aliases": [
+   "economist"
+  ]
+ },
+ {
+  "name": "India Today",
+  "category": "Newspapers and magazines",
+  "aliases": []
+ },
+ {
+  "name": "Reader's Digest",
+  "category": "Newspapers and magazines",
+  "aliases": []
+ },
+ {
+  "name": "Champak",
+  "category": "Newspapers and magazines",
+  "aliases": []
+ },
+ {
+  "name": "Amar Chitra Katha",
+  "category": "Newspapers and magazines",
+  "aliases": []
+ },
+ {
+  "name": "Vicks",
+  "category": "Health and home",
+  "aliases": [
+   "vicks vaporub",
+   "vix"
+  ]
+ },
+ {
+  "name": "Hexit",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Paludrine",
+  "category": "Health and home",
+  "aliases": [
+   "paludrin"
+  ]
+ },
+ {
+  "name": "Moov",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Iodex",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Dabur Chyawanprash",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Hajmola",
+  "category": "Health and home",
+  "aliases": [
+   "hajmola sir",
+   "dabur hajmola"
+  ]
+ },
+ {
+  "name": "Eno",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Band-Aid",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Goodknight",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "All Out",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Mortein",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Harpic",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Vim",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Saridon",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Zandu Balm",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Whisper",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Stayfree",
+  "category": "Health and home",
+  "aliases": []
+ },
+ {
+  "name": "Pampers",
+  "category": "Health and home",
+  "aliases": []
+ }
+]
