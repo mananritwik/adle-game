@@ -705,7 +705,12 @@
  {
   "name": "Parle-G",
   "category": "Biscuits and snacks",
-  "aliases": []
+  "aliases": [
+   "parle g",
+   "parle",
+   "parle gluco",
+   "parle glucose"
+  ]
  },
  {
   "name": "Britannia",

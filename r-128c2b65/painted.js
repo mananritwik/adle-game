@@ -66,6 +66,7 @@ export const PAINTED = new Set([
  "paludrine-sunday-print",
  "pan-pasand-shaadi",
  "paper-boat-river-of-memories",
+ "parle-g-dadaji",
  "pepsi-sanjana",
  "rasna-i-love-you",
  "red-label-neighbours",

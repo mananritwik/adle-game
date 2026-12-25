@@ -8,17 +8,17 @@ export const CARDS = [
   { say: 'Main hoon bioscopewala!', title: 'I’m the bioscopewala', art: 'box',
     text: 'I used to walk from lane to lane with a painted box. Children paid a coin, put an eye to a hole, and I turned the handles and sang out what they saw.' },
   { say: 'Paanch ad, paanch jhalak!', title: 'Five ads, five peeps at each', art: 'holes',
-    text: 'Today my box shows old Indian ads. Read the clue and name the brand. Get it on the first clue for 5 points. Not sure? A coin opens the next hole, with an easier clue.' },
+    text: 'Today my box shows old Indian ads. Read the clue and name the brand. Get it on the first clue for 5 points. Not sure? Tap Next clue: it costs a coin and gives an easier one.' },
   { say: 'Maachis jeeto!', title: 'Win the matchbox', art: 'boxes',
     text: 'Every ad you name wins its matchbox. Collect them, watch the ad again, and dare a friend to beat your score on the same five.' },
 ];
 export const DARE = { say: 'Muqabla hai!', title: 'A friend has dared you', art: 'holes',
-  text: 'Five old Indian ads, five clues each. Name the brand on the first clue for 5 points. If you’re stuck, a coin opens an easier clue.' };
+  text: 'Five old Indian ads, five clues each. Name the brand on the first clue for 5 points. If you’re stuck, tap Next clue for an easier one. It costs a coin.' };
 
 // Each shows once, ever, when it first matters.
 export const TIPS = {
   start: ['Naam batao!', 'Type the brand below', 'नाम बताओ!'],
-  idle: ['Atke ho?', 'Toss a coin for a clue', 'अटके हो?'],
+  idle: ['Atke ho?', 'Tap Next clue', 'अटके हो?'],
   skip: 'Easier clue. Tap a hole to look back.',
   aisle: 'Yellow: right product, wrong brand.',
   wrong: 'Red: wrong brand. Next clue is easier.',

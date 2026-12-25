@@ -6,6 +6,7 @@ import { kaleidoscope } from './kaleido.js';
 import { sound } from './sound.js';
 import { poster } from './poster.js';
 import { PATTER } from './patter.js';
+import { VOICE } from './voice.js';
 import { CARDS, DARE, STORY, TIPS, WHY } from './welcome.js';
 
 const $ = (id) => document.getElementById(id);
@@ -15,6 +16,7 @@ const store = {
   get(key, fallback) { try { return JSON.parse(localStorage.getItem(`adle:${key}`)) ?? fallback; } catch { return fallback; } },
   set(key, value) { try { localStorage.setItem(`adle:${key}`, JSON.stringify(value)); } catch { /* unsaved, still playable */ } },
 };
+try { localStorage.removeItem('adle:born'); } catch { /* an earlier version asked for a birth year */ }
 const today = rules.dayNumber(new Date());
 let ads, brands, byId, show = null, looking = 1, challenge = null;
 const game = () => show.games[show.at];
@@ -37,7 +39,7 @@ const sing = () => PATTER[verse++ % PATTER.length];
 function shout([line, english, spoken], speak = true) {
   $('shout').textContent = line; $('shout-en').textContent = english;
   replay($('shout').parentElement, 'pop');
-  if (speak) sound.say(spoken);
+  if (speak) sound.call(spoken);
 }
 function turnLine() {
   const t = game().turns.at(-1);
@@ -130,7 +132,7 @@ function drawPeeps() {
   }));
   lidsOff = open;
 }
-const progress = () => `Ad ${show.at + 1} of ${show.ids.length} · ${show.name} · ${shows.total(show.games)} points`;
+const progress = () => `Ad ${show.at + 1} of ${show.ids.length} · ${show.name} · ${shows.total(show.games)} ${shows.total(show.games) === 1 ? 'point' : 'points'}`;
 
 function drawTurn(first) {
   const g = game();
@@ -142,7 +144,7 @@ function drawTurn(first) {
   drawClue(1); drawPeeps();
   const left = rules.CLUES - g.turns.length;
   $('coins').replaceChildren(...Array.from({ length: rules.CLUES }, (_, i) => el('i', { className: i < left ? '' : 'spent' })), ` ${left} ${left === 1 ? 'coin' : 'coins'} left`);
-  $('skip').querySelector('span').textContent = left > 1 ? 'Toss a coin for the next clue' : 'Toss your last coin and see the answer';
+  $('skip-does').textContent = left > 1 ? 'Next clue · 1 coin' : 'See the answer · last coin';
   $('ask').hidden = !rules.canAskNames(g);
   $('names').hidden = !g.names;
   if (g.names) $('names').replaceChildren(...g.names.map((name) => {
@@ -155,7 +157,7 @@ function drawTurn(first) {
 
 const link = (href, textContent) => el('a', { href, target: '_blank', rel: 'noopener', textContent });
 function facts(a) {
-  const out = [el('p', { textContent: `${a.medium === 'print' ? 'First ran' : 'First aired'} ${a.yearApprox ? 'around ' : ''}${a.year}.${ageLine(a)}` })];
+  const out = [el('p', { textContent: `${a.medium === 'print' ? 'First ran' : 'First aired'} ${a.yearApprox ? 'around ' : ''}${a.year}.` })];
   if (a.tagline) {
     const same = !a.taglineEnglish || rules.normalize(a.taglineEnglish) === rules.normalize(a.tagline);
     out.push(el('p', { className: 'slogan', textContent: `“${a.tagline}”${same ? '' : ` (${a.taglineEnglish})`}` }));
@@ -169,17 +171,12 @@ function facts(a) {
   out.push(s);
   return out;
 }
-function ageLine(a) {
-  const born = store.get('born', null); if (!born) return '';
-  const age = a.year - born;
-  return age < 0 ? ` ${-age} ${age === -1 ? 'year' : 'years'} before you were born.` : age === 0 ? ' The year you were born.' : ` You were about ${age}.`;
-}
 function drawAnswer() {
   const a = ad(), g = game(), solved = g.status === 'solved', lastOne = show.at === show.ids.length - 1;
   mode('answer'); $('lid').classList.add('gone');
   $('picture').replaceChildren(player(a));
   drawPeeps();
-  const next = el('button', { className: 'skip next' }, el('b', { textContent: lastOne ? 'Dekho result!' : 'Agla ad!' }), el('span', { textContent: lastOne ? 'See your result' : 'Next ad' }));
+  const next = el('button', { className: 'skip next' }, el('b', { textContent: lastOne ? 'See your result' : 'Next ad' }), el('span', { lang: 'hi-Latn', textContent: lastOne ? 'Dekho result!' : 'Agla ad!' }));
   next.onclick = () => { if (lastOne) return finish(); show.at++; save(); sound.coin(); sound.crank(); drawTurn(true); window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' }); };
   $('answer').replaceChildren(
     el('p', { className: 'progress', textContent: progress() }),
@@ -217,7 +214,7 @@ function guess(text) {
   if (r.note) { closeOptions(); $('note').textContent = r.note === 'repeat' ? 'You already tried that one. No coin used.' : 'That brand is not on our list. No coin used.'; return; }
   commit(r.game);
 }
-$('guess').onsubmit = (e) => { e.preventDefault(); const t = $('brand').value.trim(); if (t) guess(t); else $('note').textContent = 'Type a brand, or toss a coin for the next clue.'; };
+$('guess').onsubmit = (e) => { e.preventDefault(); const t = $('brand').value.trim(); if (t) guess(t); else $('note').textContent = 'Type a brand, or tap Next clue.'; };
 $('skip').onclick = () => commit(rules.skip(game()));
 $('ask').onclick = () => commit(rules.askNames(game(), ad(), brands));
 
@@ -247,7 +244,7 @@ function finish() {
     try { await navigator.clipboard.writeText(`${text}\n${url}`); copyB.textContent = 'Copied'; setTimeout(() => { copyB.textContent = 'Copy challenge link'; }, 1800); }
     catch { dialog('Copy your challenge', el('textarea', { value: `${text}\n${url}`, rows: 6, readOnly: true })); }
   };
-  const again = el('button', { className: 'skip' }, el('b', { textContent: 'Ek aur show!' }), el('span', { textContent: 'Play five more' }));
+  const again = el('button', { className: 'skip' }, el('b', { textContent: 'Play five more' }), el('span', { lang: 'hi-Latn', textContent: 'Ek aur show!' }));
   again.onclick = () => again5();
   const other = el('button', { className: 'ask', textContent: 'Choose a different show' }); other.onclick = arrive;
   const s = store.get('stats', rules.emptyStats());
@@ -267,11 +264,11 @@ function finish() {
     };
   }).catch(() => { shareB.hidden = true; });
 }
+const mixed = () => start('mix', 'Mixed reel', shows.pickByYears(ads, 0, 9999, store.get('played', [])));
 function again5() {
   const { kind } = show, played = store.get('played', []);
-  if (kind === 'born') return start('born', show.name, shows.pickByBirth(ads, store.get('born', 1985), played));
   const era = shows.ERAS[kind];
-  return era ? start(kind, era.name, shows.pickEra(ads, kind, played)) : start('mix', 'Mixed reel', shows.pickByYears(ads, 0, 9999, played));
+  return era ? start(kind, era.name, shows.pickEra(ads, kind, played)) : mixed();
 }
 
 // ---------- arrival ----------
@@ -283,7 +280,6 @@ function arrive() {
   if (show) $('resume').replaceChildren(el('b', { textContent: 'Carry on' }), el('span', { textContent: `Ad ${show.at + 1} of 5, ${show.name}` }));
   const parked = show; show = null; drawPeeps(); show = parked;
   shout(SHOUT.arrival);
-  $('born').value = store.get('born', '');
   const played = store.get('played', []), stats = store.get('stats', rules.emptyStats());
   const card = (title, sub, go) => { const b = el('button', { type: 'button', className: 'show' }, el('b', { textContent: title }), el('span', { textContent: sub })); b.onclick = go; return b; };
   $('shows').replaceChildren(
@@ -291,19 +287,13 @@ function arrive() {
     card('Today’s five', stats.lastDay === today ? 'Played. Come back tomorrow, or replay' : 'Same five for everyone', () => start('daily', 'Today’s five', shows.dailyShow(ads, today), { day: today })));
   $('challenge').hidden = !challenge;
   if (challenge) {
-    const b = el('button', { type: 'button', className: 'skip' }, el('b', { textContent: 'Chalo, muqabla!' }), el('span', { textContent: 'Take the challenge' }));
+    const b = el('button', { type: 'button', className: 'skip' }, el('b', { textContent: 'Take the challenge' }), el('span', { lang: 'hi-Latn', textContent: 'Chalo, muqabla!' }));
     b.onclick = () => { const c = challenge; challenge = null; history.replaceState(null, '', location.pathname); start('challenge', 'Friend’s challenge', c.ids, { beat: c.beat }); };
     $('challenge').replaceChildren(el('p', { className: 'slogan', textContent: `A friend scored ${challenge.beat} out of 25 on five ads. Can you beat that?` }), b);
   }
 }
 $('resume').onclick = () => { sound.start(); drawSound(); if (game().status === 'playing') drawTurn(true); else { drawAnswer(); shout(turnLine()); } };
-$('birth').onsubmit = (e) => {
-  e.preventDefault();
-  const y = Number($('born').value), max = new Date().getFullYear() - 5;
-  if (!Number.isInteger(y) || y < 1930 || y > max) { $('born-note').textContent = `Enter a four-digit year from 1930 to ${max}.`; return; }
-  $('born-note').textContent = ''; store.set('born', y);
-  start('born', `${y} childhood`, shows.pickByBirth(ads, y, store.get('played', [])));
-};
+$('start').onclick = () => mixed();
 
 // ---------- album and dialogs ----------
 function dialog(title, ...body) { const h = el('h2', { textContent: title, tabIndex: -1 }); $('dialog-body').replaceChildren(h, ...body); $('dialog').className = ''; if (!$('dialog').open) $('dialog').showModal(); h.focus(); $('dialog').scrollTop = 0; }
@@ -354,7 +344,7 @@ function welcome(cards, done) { // skippable at any point; seen once, then only 
   const box = $('welcome'); let at = 0;
   const draw = () => {
     const card = cards[at], last = at === cards.length - 1;
-    const next = el('button', { type: 'button', className: 'skip' }, el('b', { textContent: last ? (done ? 'Chalo, muqabla!' : 'Chalo, dekho!') : 'Aage dekho!' }), el('span', { textContent: last ? (done ? 'Take the challenge' : 'Start') : 'Next' }));
+    const next = el('button', { type: 'button', className: 'skip' }, el('b', { textContent: last ? (done ? 'Take the challenge' : 'Start') : 'Next' }), el('span', { lang: 'hi-Latn', textContent: last ? (done ? 'Chalo, muqabla!' : 'Chalo, dekho!') : 'Aage dekho!' }));
     next.onclick = () => { if (!last) { at++; return draw(); } box.close(); if (done) done(); else if (phone.matches) $('arrival').scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' }); };
     const skip = el('button', { type: 'button', className: 'plain', textContent: done ? 'Not now' : 'Skip' }); skip.onclick = () => box.close();
     const title = el('h2', { id: 'welcome-title', tabIndex: -1 }, el('b', { textContent: card.say, lang: 'hi-Latn' }), el('span', { textContent: card.title }));
@@ -447,6 +437,8 @@ if (!calm && matchMedia('(pointer: fine)').matches) addEventListener('pointermov
   $('rig').style.setProperty('--ry', `${x * 15}deg`); $('rig').style.setProperty('--rx', `${y * -7}deg`);
 });
 
+$('voice-credit').hidden = !Object.keys(VOICE).length;
+
 // ---------- begin ----------
 // The public site names its release in the page. If a browser kept an older page, fetch the new one before starting.
 // Waits a second at most, tries once per release, and does nothing on a Mac copy, where the name is empty.
@@ -461,7 +453,7 @@ async function newest() {
 }
 try {
   await newest();
-  [ads, brands] = await Promise.all(['r-88e1758b/ads.json', 'r-88e1758b/brands.json'].map((u) => fetch(u).then((r) => { if (!r.ok) throw new Error(u); return r.json(); })));
+  [ads, brands] = await Promise.all(['r-128c2b65/ads.json', 'r-128c2b65/brands.json'].map((u) => fetch(u).then((r) => { if (!r.ok) throw new Error(u); return r.json(); })));
   registerPrint(ads);
   byId = new Map(ads.map((a) => [a.id, a]));
   const m = /^#c=(.+)$/.exec(location.hash); challenge = m && shows.decodeChallenge(ads, m[1]);
