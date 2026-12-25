@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adle: the Indian ad bioscope</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Remember the ads between the shows? Peep into a painted bioscope, guess classic Indian TV ads from your childhood, and collect their matchboxes.">
+<meta name="theme-color" content="#123a63">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23d2301c'/><circle cx='50' cy='50' r='33' fill='%23ffc61a'/><circle cx='50' cy='50' r='21' fill='%2322100c'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bakbak+One&family=Mukta:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&text=%E0%A5%A7%E0%A5%A8%E0%A5%A9%E0%A5%AA%E0%A5%AB&display=swap">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body data-mode="arrival">
+<div class="scene" id="scene" aria-hidden="true"><img src="assets/lane.jpg" alt="" width="2000" height="1125"></div>
+<main class="lane">
+  <section class="bioscope" aria-label="Bioscope">
+    <div class="rig" id="rig">
+      <div class="caller">
+        <button id="caller" aria-label="The bioscopewala"><img src="assets/caller.svg" alt="" width="240" height="250"></button>
+        <p class="shout"><b id="shout" lang="hi-Latn">Aao, aao!</b><span id="shout-en">Come, come!</span></p>
+      </div>
+      <header class="crown"><h1><b>Adle</b> <span lang="hi">ऐड ले</span></h1>
+        <button class="peacock" aria-label="Peacock"></button><button class="peacock second" aria-label="Peacock"></button></header>
+      <span class="crank left" aria-hidden="true"><i></i></span>
+      <button class="crank" id="crank" aria-label="Turn the handles"><i></i></button>
+      <div class="box">
+        <div class="side-wall" aria-hidden="true"></div>
+        <div class="view" id="view">
+          <div class="hole" id="hole">
+            <canvas id="kaleido" aria-hidden="true"></canvas>
+            <div class="picture" id="picture" aria-live="polite"></div>
+            <div class="lid" id="lid" aria-hidden="true"></div>
+          </div>
+          <span class="hang big" aria-hidden="true"><i></i></span>
+        </div>
+        <ol class="peeps" id="peeps" aria-label="Clues"></ol>
+        <div class="bumper">
+          <button class="reflector" id="open-rules">Rules</button>
+          <button class="plate" id="open-album"><b id="album-count">0 / 59</b><span>boxes</span></button>
+          <button class="reflector" id="sound" aria-pressed="false">Sound off</button>
+          <p class="slogan-strip"><span aria-hidden="true">Dekho</span> <i></i> <button id="ok" aria-label="Horn">OK</button> <i></i> <span aria-hidden="true">Please</span></p>
+        </div>
+      </div>
+      <div class="stand" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="side">
+    <article class="panel arrival" id="arrival">
+      <div id="challenge" hidden></div>
+      <h2>Remember the ads better than the shows?</h2>
+      <p>Long before cable, a bioscopewala brought a painted box to your lane. You paid a coin and peeped in at the pictures.</p>
+      <p>This one is full of ads a whole country can still quote. Name the brand, win its matchbox.</p>
+      <button class="skip" id="resume" hidden></button>
+      <form id="birth" class="birth" novalidate>
+        <label for="born">What year were you born?</label>
+        <div class="field"><input id="born" inputmode="numeric" maxlength="4" placeholder="1988" autocomplete="bday-year"><button class="go" type="submit">Play my childhood</button></div>
+        <p class="note" id="born-note" role="status"></p>
+      </form>
+      <p class="or">Or pick a show</p>
+      <div class="shows" id="shows"></div>
+    </article>
+
+    <form class="panel" id="guess" autocomplete="off" hidden>
+      <p class="progress" data-progress></p>
+      <label for="brand">Which brand is it?</label>
+      <div class="field">
+        <input id="brand" type="text" placeholder="Which brand?" role="combobox" aria-expanded="false" aria-controls="options" aria-autocomplete="list" enterkeyhint="go" autocapitalize="words" spellcheck="false">
+        <ul id="options" role="listbox" aria-label="Brands" hidden></ul>
+        <button class="go" type="submit">Guess</button>
+      </div>
+      <div class="names" id="names" hidden></div>
+      <p class="note" id="note" role="status"></p>
+      <button class="skip" id="skip" type="button"><b lang="hi-Latn">Paisa pheko, tamasha dekho!</b><span>Toss a coin for the next clue</span></button>
+      <button class="ask" id="ask" type="button">Stuck? Show four names for a coin</button>
+      <p class="coins" id="coins"></p>
+    </form>
+
+    <article class="panel answer" id="answer" hidden></article>
+    <article class="panel finale" id="finale" hidden></article>
+    <footer>Ads belong to their owners and play from YouTube. Clues, stories, drawings and sounds are our own, with sources on every answer.</footer>
+  </section>
+</main>
+<button class="cow" id="cow" hidden aria-label="A cow is blocking the box. Ask her to move"><img src="assets/cow.svg" alt=""></button>
+<div class="rain" id="rain" aria-hidden="true" hidden></div>
+<p class="toast" id="toast" role="status" hidden></p>
+<dialog id="dialog"><div id="dialog-body"></div><form method="dialog"><button class="go">Close</button></form></dialog>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
