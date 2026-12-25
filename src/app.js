@@ -6,6 +6,7 @@ import { kaleidoscope } from './kaleido.js';
 import { sound } from './sound.js';
 import { poster } from './poster.js';
 import { PATTER } from './patter.js';
+import { CARDS, DARE, STORY, TIPS, WHY } from './welcome.js';
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter((k) => k != null)); return n; };
@@ -149,7 +150,7 @@ function drawTurn(first) {
     b.onclick = () => guess(name); return b;
   }));
   $('note').textContent = ''; $('brand').value = ''; closeOptions();
-  if (first) shout(turnLine());
+  if (first && !firstAdHelp()) shout(turnLine());
 }
 
 const link = (href, textContent) => el('a', { href, target: '_blank', rel: 'noopener', textContent });
@@ -207,6 +208,8 @@ function commit(next) {
     drawAnswer(); $('answer').tabIndex = -1; $('answer').focus({ preventScroll: true });
   }
   shout(turnLine());
+  clearTimeout(idleTip);
+  if (next.status === 'playing' && TIPS[spent.type] && tipOnce(spent.type)) $('note').textContent = TIPS[spent.type];
 }
 function guess(text) {
   if (rules.normalize(text) === 'gabbar') return egg('gabbar', () => shout(['Kitne aadmi the?', 'How many men were there?', 'कितने आदमी थे?']));
@@ -326,11 +329,53 @@ function album() {
   $('dialog').className = 'wide';
 }
 $('open-album').onclick = () => ads && album();
-$('open-rules').onclick = () => dialog('How to play',
-  el('p', { textContent: 'A show is five classic Indian ads, from TV and print. Name the brand behind each.' }),
-  el('p', { textContent: 'You get five coins an ad. A wrong guess, a skip or asking for four names costs one, and opens the next peephole with an easier clue. Tap an open peephole to look again.' }),
-  el('p', { textContent: 'Solve it on the first clue for 5 points, on the last for 1. A yellow peephole means the wrong brand from the right aisle: soap for soap, scooter for scooter.' }),
-  el('p', { textContent: 'Every ad you solve wins its matchbox. And look around the lane: a few things do more than you would expect.' }));
+const hole = (kind, digit, text) => el('li', {}, el('span', { className: `peep ${kind}`, textContent: digit, ariaHidden: 'true' }), el('span', { textContent: text }));
+function howToPlay() {
+  const again = el('button', { type: 'button', className: 'ask', textContent: 'See the welcome again' }); again.onclick = () => { $('dialog').close(); welcome(CARDS); };
+  dialog('How to play',
+    el('p', { textContent: 'A show is five classic Indian ads, from TV and print. Name the brand behind each.' }),
+    el('p', { textContent: 'You get five coins an ad. A wrong guess, a skip or asking for four names costs one, and opens the next hole with an easier clue. Solve it on the first clue for 5 points, on the last for 1.' }),
+    el('ul', { className: 'legend' }, hole('open looking', '१', 'The clue you are reading. Tap any open hole to look again'), hole('open aisle', '२', 'Right kind of product, wrong brand: soap for soap, scooter for scooter'), hole('open wrong', '३', 'Wrong brand'), hole('open skipped', '४', 'You tossed a coin'), hole('open right', '५', 'You got it')),
+    el('p', { textContent: 'Every ad you solve wins its matchbox. And look around the lane: a few things do more than you would expect.' }), again);
+}
+$('open-rules').onclick = $('how').onclick = howToPlay;
+$('story').onclick = () => dialog('The story behind it', ...(WHY ? [el('p', { className: 'slogan', textContent: WHY })] : []),
+  ...STORY.flatMap(([title, paras, sources]) => [el('h3', { textContent: title }), ...paras.map((textContent) => el('p', { textContent })),
+    ...(sources.length ? [el('p', { className: 'sources' }, 'Source: ', ...sources.flatMap(([name, url], k) => [k ? ', ' : '', link(url, name)]))] : [])]));
+
+// ---------- the first visit ----------
+const pic = (src, className = '') => el('img', { src: `assets/${src}`, alt: '', className });
+const CARD_ART = {
+  box: () => [pic('caller.svg', 'w-man'), pic('box/crown.webp', 'w-crown'), el('span', { className: 'w-box' }, ...[1, 2, 3].map(() => el('i', { className: 'peep open' })))],
+  holes: () => [el('span', { className: 'w-holes' }, ...HINDI.map((d, k) => el('span', {}, el('i', { className: `peep ${k ? 'shut' : 'open looking'}`, textContent: d }), el('b', { textContent: 5 - k }))), el('small', { textContent: 'points' }))],
+  boxes: () => ['mdh-asli-masale', 'vicco-turmeric-bride', 'taj-mahal-tea-wah-taj'].map((id) => pic(`labels/${id}.webp`, 'w-label')),
+};
+function welcome(cards, done) { // skippable at any point; seen once, then only from How to play
+  const box = $('welcome'); let at = 0;
+  const draw = () => {
+    const card = cards[at], last = at === cards.length - 1;
+    const next = el('button', { type: 'button', className: 'skip' }, el('b', { textContent: last ? (done ? 'Chalo, muqabla!' : 'Chalo, dekho!') : 'Aage dekho!' }), el('span', { textContent: last ? (done ? 'Take the challenge' : 'Start') : 'Next' }));
+    next.onclick = () => { if (!last) { at++; return draw(); } box.close(); if (done) done(); else if (phone.matches) $('arrival').scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' }); };
+    const skip = el('button', { type: 'button', className: 'plain', textContent: done ? 'Not now' : 'Skip' }); skip.onclick = () => box.close();
+    const title = el('h2', { id: 'welcome-title', tabIndex: -1 }, el('b', { textContent: card.say, lang: 'hi-Latn' }), el('span', { textContent: card.title }));
+    box.replaceChildren(el('div', { className: `w-art ${card.art}`, ariaHidden: 'true' }, ...CARD_ART[card.art]()), title, el('p', { textContent: card.text }), next,
+      el('div', { className: 'w-foot' }, el('span', { className: 'dots', ariaLabel: cards.length > 1 ? `Card ${at + 1} of ${cards.length}` : '' }, ...(cards.length > 1 ? cards.map((_, k) => el('i', { className: k === at ? 'on' : '' })) : [])), ...(last && !done ? [] : [skip])));
+    title.focus();
+  };
+  if (!box.open) box.showModal();
+  draw(); box.scrollTop = 0;
+}
+$('welcome').addEventListener('close', () => store.set('met', true));
+
+let idleTip;
+const tipOnce = (name) => { const seen = store.get('tips', []); if (seen.includes(name)) return false; store.set('tips', [...seen, name]); return true; };
+const point = (node) => { replay(node, 'point'); node.onanimationend = (e) => { if (e.target === node) node.classList.remove('point'); }; };
+function firstAdHelp() { // his bubble says it, the thing itself glows
+  if (!tipOnce('start')) return false;
+  shout(TIPS.start); point(document.querySelector('#guess .field'));
+  idleTip = setTimeout(() => { if (document.body.dataset.mode === 'guess' && !game().turns.length && !$('brand').value && !$('dialog').open && tipOnce('idle')) { shout(TIPS.idle); point($('skip')); } }, 14000);
+  return true;
+}
 function drawSound() { $('sound').textContent = sound.on ? 'Sound on' : 'Sound off'; $('sound').setAttribute('aria-pressed', String(sound.on)); }
 $('sound').onclick = () => { sound.toggle(); store.set('mute', !sound.on); drawSound(); };
 const realStart = sound.start.bind(sound);
@@ -382,7 +427,7 @@ $('crank').onclick = () => { // nothing new to wind on to, so the roll tugs and 
   sound.crank(); turnCrank(1); shout(sing());
   if (document.body.dataset.mode === 'arrival') scope.spin(.45); else replay($('picture'), 'tug');
 };
-setInterval(() => { if (!calm && !document.hidden && document.body.dataset.mode === 'arrival' && !$('dialog').open) shout(sing(), false); }, 5000);
+setInterval(() => { if (!calm && !document.hidden && document.body.dataset.mode === 'arrival' && !$('dialog').open && !$('welcome').open) shout(sing(), false); }, 5000);
 let cowTimer, cowCame = false;
 function waitForCow() {
   clearTimeout(cowTimer);
@@ -408,7 +453,9 @@ try {
   registerPrint(ads);
   byId = new Map(ads.map((a) => [a.id, a]));
   const m = /^#c=(.+)$/.exec(location.hash); challenge = m && shows.decodeChallenge(ads, m[1]);
+  const fresh = !store.get('met', false) && !store.get('show', null) && !won().length && !store.get('stats', null);
   arrive();
+  if (fresh) { if (challenge) welcome([DARE], () => $('challenge').querySelector('button').click()); else welcome(CARDS); }
 } catch (error) {
   console.error(error);
   $('arrival').replaceChildren(el('h2', { textContent: 'The show could not start' }), el('p', { textContent: 'Check your connection and reload the page.' }));
